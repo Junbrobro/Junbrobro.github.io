@@ -9,16 +9,16 @@
 
 main:
   - title: "Projects"
-    url: /Projects/
+    url: /teaching/
 
   - title: "Experience"
-    url: /Experience/    
+    url: /posts/    
     
   - title: "Portfolio"
     url: /portfolio/
         
   - title: "Skills"
-    url: /Skills/
+    url: /talks/
     
   - title: "CV"
     url: /cv/
